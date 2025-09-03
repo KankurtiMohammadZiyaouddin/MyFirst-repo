@@ -1,2 +1,3 @@
 # MyFirst-repo
-this is my First repository
+This is my First repository
+Author - Mohammad Ziyaouddin
